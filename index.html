@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brio - Login/Signup</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@400;500;600;700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cover-box" id="cover-box"></div>
+    <!-- LEFT PANEL -->
+    <div class="left-area" id="left-area">
+      <!-- ACTUAL CONTENT -->
+      <div class="form-container">
+        <div>
+          <div class="logo">
+            <img src="/assets/filler-logo.svg" alt="A descriptive text" />
+          </div>
+          <div class="welcome-area">
+            <h1>Let's get started!</h1>
+            <p>
+              Create your account and take the first step towards financial
+              clarity
+            </p>
+          </div>
+        </div>
+        <!-- FORM STARTS HERE -->
+        <form id="signup-form" class="signup-form">
+          <div class="input-group">
+            <label for="signup-email">Email</label>
+            <input
+              id="signup-email"
+              type="email"
+              placeholder="Enter your email"
+              required />
+          </div>
+          <div class="input-group">
+            <label for="signup-pw">Password</label>
+            <input
+              id="signup-pw"
+              type="password"
+              placeholder="Create a password"
+              autocomplete="new-password" minlength="8" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters"
+              required />
+              
+          </div>
+          
+          <button id="signup-submit" class="btn" type="submit">Sign Up</button>
+        </form>
+        <div class="bottom-container">
+          <p>
+            Already have an account?
+            <b><a id="login-link" href="#right-area">Login</a></b>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right-area" id="right-area">
+      <div class="form-container">
+        <div>
+          <div class="logo">
+            <img src="/assets/filler-logo.svg" alt="A descriptive text" />
+          </div>
+          <div class="welcome-area">
+            <h1>Welcome Back!</h1>
+            <p>Enter your email and password to access your account</p>
+          </div>
+        </div>
+        <form id="login-form" class="login-form">
+          <div class="input-group">
+            <label for="login-email">Email</label>
+            <input
+              id="login-email"
+              type="email"
+              placeholder="Enter your email"
+              required />
+          </div>
+
+          <div class="input-group">
+            <label for="login-password">Password</label>
+            <input
+              id="login-password"
+              type="password"
+              placeholder="Enter your password"
+              autocomplete="current-password"
+              required />
+
+            <div class="forgot-wrap">
+              <a href="#" class="forgot-link">Forgot Password?</a>
+            </div>
+          </div>
+
+          <button id="login-submit" class="btn" type="submit">Login</button>
+        </form>
+        <div class="bottom-container">
+          <p>
+            Don't have an account?
+            <b><a id="signup-link" href="#left-area">Sign Up</a></b>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
